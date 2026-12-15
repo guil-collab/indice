@@ -92,6 +92,10 @@
           <svg class="folder-icon" viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g6a" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:#a8d8f0"/><stop offset="100%" style="stop-color:#6aafe0"/></linearGradient><linearGradient id="g6b" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:#88c4ec"/><stop offset="100%" style="stop-color:#4e96cc"/></linearGradient></defs><path d="M5 32 Q5 26 11 26 L44 26 Q48 26 50 22 L56 14 Q58 10 63 10 L109 10 Q115 10 115 16 L115 32 Z" fill="url(#g6a)" stroke="#4080b0" stroke-width="1.5"/><rect x="5" y="30" width="110" height="64" rx="7" fill="url(#g6b)" stroke="#4080b0" stroke-width="1.5"/><rect x="5" y="30" width="110" height="64" rx="7" fill="rgba(255,255,255,0.13)"/></svg>
           <span class="folder-label">Herramientas musicales</span>
         </button>
+        <button class="folder-btn" onclick="openModal('mezcla')">
+          <svg class="folder-icon" viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g7a" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:#a8d8f0"/><stop offset="100%" style="stop-color:#6aafe0"/></linearGradient><linearGradient id="g7b" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:#88c4ec"/><stop offset="100%" style="stop-color:#4e96cc"/></linearGradient></defs><path d="M5 32 Q5 26 11 26 L44 26 Q48 26 50 22 L56 14 Q58 10 63 10 L109 10 Q115 10 115 16 L115 32 Z" fill="url(#g7a)" stroke="#4080b0" stroke-width="1.5"/><rect x="5" y="30" width="110" height="64" rx="7" fill="url(#g7b)" stroke="#4080b0" stroke-width="1.5"/><rect x="5" y="30" width="110" height="64" rx="7" fill="rgba(255,255,255,0.13)"/></svg>
+          <span class="folder-label">Mezcla y Master Musical</span>
+        </button>
       </div>
     </div>
   </div>
@@ -142,6 +146,9 @@
       ]},
       musicales:{label:'Herramientas musicales',folder:'Herramientas musicales',tools:[
         {file:'Entrenamiento auditivo',name:'Entrenamiento auditivo',desc:'Reconoce tonalidad, grados del bajo, acordes, progresiones y modos'}
+      ]},
+      mezcla:{label:'Mezcla y Master Musical',folder:'Mezcla y Master Musical',tools:[
+        {file:'Hueco Chuleta de Frecuencias',name:'Hueco · Chuleta de frecuencias',desc:'Dónde chocan los instrumentos y cómo ecualizarlos en una mezcla electrónica'}
       ]}
     };
     function openModal(id){
